@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Windows files
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp

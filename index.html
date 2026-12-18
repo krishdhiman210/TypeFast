@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Test</title>
+    <link rel="icon" href="icon.jpg">
+    <link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="logo.jpg" >
+        </div>
+        <div class="refresh">
+            <button id="refresh">
+            <i class="fa-solid fa-rotate"></i>
+            </button>
+        </div>
+        <div class="hero-title">
+            <h1>Typing Speed Test</h1>
+        </div>
+        <div class="hero-description">
+            <p>Type the given sentence as fast and accurately as you can!</p>
+        </div>
+            <div class="typing-control">
+        <div class="difficulty">
+            <i class="fa-solid fa-signal"></i>
+            <select id="difficulty">
+                <option>Easy</option>
+                 <option>Medium</option>
+                  <option>Hard</option>
+            </select>
+        </div>
+        <div class="timer">
+            <i class="fa-regular fa-clock"></i>
+            <span class="time">60sec</span>
+        </div>
+        <button class="new-text">
+            <i class="fa-solid fa-rotate-right"></i>
+           New Text</button>
+            </div>
+            <div class="typing-container">
+        <div class="sentence">
+            sentence will appear here...
+        </div>
+        <textarea class="typing-input" placeholder="Start typing here..." rows="4"></textarea>
+        </div>
+        <div class="result-container">
+            <div class="wpm">
+                <i class="fa-solid fa-gauge-high"></i>
+                WPM 
+            <span id="wpm">0</span>    
+            </div>
+            <div class="accuracy">
+                <i class="fa-solid fa-bullseye"></i>
+                Accuracy
+                <span id="accuracy">0%</span></div>
+            <div class="wrong-words">
+                <i class="fa-solid fa-circle-xmark"></i>
+                Wrong Words
+               <span id="wrong-word">0</span>
+            </div>
+            <div class="word-count">
+                <i class="fa-solid fa-list-ol"></i>
+                Words Typed
+            <span id="words">0</span>    
+            </div>
+            </div>
+            <button class="start-btn">
+                <i class="fa-solid fa-play"></i>
+            Start Test    
+            </button>
+        <footer class="footer">
+            <p>TypeFast .Improve Your Typing Skills ❤️</p>
+             <p>&copy; 2026 TypeFast. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+<script src="test.js"></script>
+</html>
